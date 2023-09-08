@@ -1,1 +1,1 @@
-O Sungbot é uma criação de [@Yuri3358](https://github.com/Yuri3358), este repositório está regido pelas regras de direito de uso da MIT-License até o presente momento. 
+O Sungbot é uma criação de [@Yuri3358](https://github.com/Yuri3358), este repositório está regido pelas regras de direito de uso da Licença MIT até o presente momento. 
