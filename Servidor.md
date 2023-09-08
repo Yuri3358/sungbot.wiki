@@ -7,7 +7,7 @@ Os comandos pertencentes a essa categoria são responsáveis por alterar a estru
 ## Lista de Comandos de Servidor
 
 ### [Modo de Autodestruição](https://github.com/Yuri3358/sungbot/blob/master/commands/sdm.py)
-Abreviado como M.A.D ou S.D.M (self-destruction mode), esse comando apaga todos os canais visíveis pelo bot, consequentemente excluindo as categorias. Essa funcionalidade está disponível somente para o proprietário do bot através do decorador @is_owner().
+Abreviado como M.A.D ou S.D.M (self-destruction mode), esse comando apaga todos os canais visíveis pelo bot, consequentemente excluindo as categorias. Essa funcionalidade está disponível somente para o proprietário do bot através do decorador `@is_owner()`.
 
 Importante destacar que este comando é extremamente perigoso de usar, ao ponto de precisar de um código secreto de acionamento para evitar acidentes desastrosos. Ao excluir todos os chats é recomendável refletir cautelosamente, tendo em vista que os canais de texto podem armazenar conteúdos importantes e lembranças saudosas.
 
