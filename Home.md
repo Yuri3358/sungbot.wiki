@@ -14,7 +14,7 @@ O Sungbot provê de comandos úteis que facilitam o cotidiano dos usuários do D
 ### Legendas
 As seções de comandos possuem alguns símbolos para reduzir o excesso de texto na tela, principalmente para desenvolvedores de bots mais experientes, contudo, a compreensão destes marcadores não requer tempo e estudo aprofundado.
 
-- Colchetes [ ]: os colchetes são utilizados para denotar parâmetros opcionais em comandos, isto é, argumento cuja a falta não compromete o funcionamento do comando.
+- Colchetes [ ]: os colchetes são utilizados para denotar parâmetros opcionais em comandos, isto é, argumento cuja a falta não compromete o funcionamento do comando;
 
 - Chaves { }: as chaves representam argumentos obrigatórios, ou seja, caso não sejam passados o comando não funcionará.
 
