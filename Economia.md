@@ -39,11 +39,8 @@ class CurrencyData
 ```
 
 ## Lista de Comandos
-
-### Register
-O comando `/finances register` é obrigatório antes de qualquer outro, pois ele é o responsável por criar um documento nomeado pelo ID do usuário, ou seja, ao utilizar outro comando da categoria antes deste, resultará em uma mensagem de alerta. Ao criar uma conta no banco do bot, o usuário terá a possibilidade de obter credits (codinome da moeda virtual do bot).
-
-Forma de utilização: `/finances register`
+### Aviso
+Para todos os comandos que exigem uma conta criada, deve-se usar o comando novamente para reconhecê-la
 
 ### Wealth
 Com o comando Wealth, é possível ver o saldo da sua conta. O ID do usuário é capturado e a função `get_user_wealth()` o recebe como parâmetro. Por fim, o valor da conta é retornado ao usuário.
@@ -114,6 +111,6 @@ Para o pleno funcionamento do comando `/finances inflation`, o valor da taxa é 
 Esta é a função mais complexa do grupo das alteradoras, pois atualiza dois documentos simultaneamente. A quantia especificada é subtraída do remetente da transação e adicionada ao destinatário, as subtrações e adições usam o valor anterior da conta (saldo atual +- quantia) como referência.
 
 #### Register: `create_account()`
-A maioria das funções explicadas anteriormente dependem primordialmente desta para funcionar, tendo em vista que ela cria o documento com o ID do usuário que aciona o comando `/finances register`. 
+A maioria das funções explicadas anteriormente dependem primordialmente desta para funcionar, tendo em vista que inicialmente é verificado se o usuário tem uma conta ou não. 
 
 Primeiramente, a função verifica se o documento existe na coleção `Users`, caso sim, ele não criará a repartição. Do contrário, ele criará o documento com o campo `credits` de valor 0.
