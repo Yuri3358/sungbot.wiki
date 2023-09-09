@@ -92,3 +92,9 @@ Caso nenhum usuário seja passado, o ícone do autor do comando será retornado 
 
 Forma de utilização: `/icon [id do usuário | menção]`
 
+***
+
+### [Ping](https://github.com/Yuri3358/sungbot/blob/master/commands/latency.py)
+Assim como o anterior, o comando `/ping` funciona a partir da biblioteca discord.py. Este comando mede, em milissegundos, o tempo que o usuário leva para receber uma resposta do bot.
+
+Forma de utilização: `/ping`
