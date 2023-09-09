@@ -19,7 +19,7 @@ As seções de comandos possuem alguns símbolos para reduzir o excesso de texto
 - Chaves { }: as chaves representam argumentos obrigatórios, ou seja, caso não sejam passados o comando não funcionará.
 
 ## Dependências
-Para executar alguns comandos, o Sungbot requisita algumas variáveis de ambiente, que estão organizadas em dois arquivos: `.firebase_credentials.env` e o `.env`.
+Para executar alguns comandos, o Sungbot requisita algumas variáveis de ambiente, que estão organizadas em dois arquivos: `.firebase_credentials.env` e o `.env`, ambos localizados na raíz do projeto (mesmo local que o `main.py`)
 
 - `.firebase_credentials.env`: arquivo que contém todos os lados considerados privados do certificado de autorização JSON do firebase, tal certificação pode ser obtida no [site](https://firebase.google.com) na seção de configurações do projeto. No arquivo, as variáveis devem ser nomeadas com os nomes das chaves da imagem.
 
