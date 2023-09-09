@@ -1,4 +1,10 @@
 # Comandos de Economia
+## Sumário
+* [Apresentação](https://github.com/Yuri3358/sungbot/wiki/Economia/_edit#apresenta%C3%A7%C3%A3o)
+* [Arquitetura do Banco de Dados](https://github.com/Yuri3358/sungbot/wiki/Economia/_edit#arquitetura-do-banco-de-dados)
+* [Lista de Comandos](https://github.com/Yuri3358/sungbot/wiki/Economia/_edit#arquitetura-do-banco-de-dados)
+* [Operadores de Banco de Dados](https://github.com/Yuri3358/sungbot/wiki/Economia/_edit#operadores-de-banco-de-dados)
+
 ## Apresentação
 Os comandos de economia envolvem todo o sistema monetário do Bot, ou seja, a moeda virtual. A criação desta categoria envolveu alguns dias de planejamento até chegar no produto atual. Esta seção de comandos marca o início da integração do Bot com o banco de dados Firestore, abrindo portas para outros projetos envolvendo CRUD.
 
@@ -94,3 +100,20 @@ Esta função retorna o valor atual da inflação da moeda corrente. A busca oco
 Para retornar o valor atual da diária, é indispensável o trabalho desta função. Assim como as duas funções anteriores, esta faz o uso do documento `currencydata`, onde está armazenado o valor da diária. 
 
 ### Alteradores
+
+#### Work: `work()`
+Função responsável por alterar o saldo da conta do usuário a partir do trabalho realizado. A lógica funciona alterando o campo `credits` do documento próprio do usuário para o valor da soma do saldo antigo e a diária do trabalho, funcionando junto com o `get_current_wage()`.
+
+#### Symbol: `set_currency_symbol()`
+Para alterar o símbolo da moeda corrente, é utilizada esta função. O valor do símbolo é obtido no documento `currencydata` e atualizado a partir do parâmetro passado.
+
+#### Inflation: `inflation()`
+Para o pleno funcionamento do comando `/finances inflation`, o valor da taxa é passado através dessa função. O valor da inflação é alterado no banco de dados, que pode ser lido mediante a função `get_inflation()`.
+
+#### Pix: `transfer_money()`
+Esta é a função mais complexa do grupo das alteradoras, pois atualiza dois documentos simultaneamente. A quantia especificada é subtraída do remetente da transação e adicionada ao destinatário, as subtrações e adições usam o valor anterior da conta (saldo atual +- quantia) como referência.
+
+#### Register: `create_account()`
+A maioria das funções explicadas anteriormente dependem primordialmente desta para funcionar, tendo em vista que ela cria o documento com o ID do usuário que aciona o comando `/finances register`. 
+
+Primeiramente, a função verifica se o documento existe na coleção `Users`, caso sim, ele não criará a repartição. Do contrário, ele criará o documento com o campo `credits` de valor 0.
