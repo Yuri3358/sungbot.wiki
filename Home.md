@@ -18,3 +18,15 @@ As seções de comandos possuem alguns símbolos para reduzir o excesso de texto
 
 - Chaves { }: as chaves representam argumentos obrigatórios, ou seja, caso não sejam passados o comando não funcionará.
 
+## Dependências
+Para executar alguns comandos, o Sungbot requisita algumas variáveis de ambiente, que estão organizadas em dois arquivos: `.firebase_credentials.env` e o `.env`.
+
+- `.firebase_credentials.env`: arquivo que contém todos os lados considerados privados do certificado de autorização JSON do firebase, tal certificação pode ser obtida no [site](https://firebase.google.com) na seção de configurações do projeto. No arquivo, as variáveis devem ser nomeadas com os nomes das chaves da imagem.
+
+<img src="https://i.imgur.com/nhdMifz.png" width="350px" height="250px">
+
+- `.env`: aqui se localiza o token do bot e os das APIs mencionadas na seção de [Consulta](https://github.com/Yuri3358/sungbot/wiki/Consulta). Além disso, o arquivo também comporta o código de acionamento do [M.A.D](https://github.com/Yuri3358/sungbot/wiki/Servidor#modo-de-autodestruição). As variáveis devem ser nomeadas conforme a imagem abaixo.
+
+![pilot_naming](https://i.imgur.com/ctOJZEg.png)
+
+###
