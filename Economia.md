@@ -67,7 +67,7 @@ Forma de utilização: `/finances dashboard`
 ### Inflation
 Este comando ajusta a inflação da moeda, ou seja, a desvalorização dela. Simultaneamente, o valor da diária recebe um incremento para ser corrigido pela taxa inflacionária. Vale salientar que ao alterar para uma inflação alta demais, as diárias e as contas bancárias terão números altíssimos, tornando o sistema monetário um pouco caótico. 
 
-Inserir uma inflação negativa irá reduzir a taxa atual e se o módulo dos números forem o mesmo (n e -n, 15 e -15) a taxa inflacionária será zero. Ao colocar o valor nulo, acontecerá algo semelhante a inflação será "cancelada". 
+Inserir uma inflação negativa irá reduzir a taxa atual e se o módulo dos números forem o mesmo (n e -n, 15 e -15) a taxa inflacionária será zero. Ao colocar o valor nulo, acontecerá algo semelhante e a inflação será "cancelada". 
 
 O núcleo desse comando é a função `inflation()`, que recebe a taxa (em porcentagem) mediante interação do usuário. É notório o conhecimento básico em porcentagem e de noções de economia básica para construir o sistema de inflação do Sungbot.
 
