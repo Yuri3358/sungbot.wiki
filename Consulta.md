@@ -11,8 +11,8 @@ de ser convertidos no formato JSON para serem trabalhados dentro do código.
 O comando Weather é responsável por coletar dados meteorológicos através da API [Tomorrow.io](https://tomorrow.io). A interação 
 retorna informações sobre a temperatura, a umidade, a velocidade dos ventos e a probabilidade de chuva de uma cidade.
 
-A API requer um *token de autorização*, para consegui-lo basta criar uma conta no site mencionado (através do Github ou Google)
-e gerar o código. a credencial deve ser inserida em um arquivo .env sob o nome de `TOMORROW_TOKEN` (caso sensitivo).
+A API requer um *token de autorização*, para consegui-lo, basta criar uma conta no site mencionado (através do Github ou Google)
+e gerar o código. A credencial deve ser inserida em um arquivo .env sob o nome de `TOMORROW_TOKEN` (caso sensitivo).
 
 Caso não consiga logar com o Github ou Google, a conta pode ser facilmente criada fornecendo email e senha adequados. A senha deve começar com letra maiúscula e ser alfanumérica, ou seja, composta por letras e números.
 
