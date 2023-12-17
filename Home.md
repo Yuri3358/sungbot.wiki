@@ -1,6 +1,6 @@
 # The Sungbot Wiki (A Wiki Sungbot)
 ## Apresentação
-Esta é a wiki oficial do Projeto Sungbot, aqui você encontrará melhores detalhes sobre cada funcionalidade do bot. Essa produção é destinada para usuários curiosos e desenvolvedores que desejam fazer fork deste repositório.
+Esta é a wiki oficial do Projeto Sungbot, aqui você encontrará maiores detalhes sobre cada funcionalidade do bot. Essa produção é destinada para usuários curiosos e desenvolvedores que desejam fazer fork deste repositório.
 
 ## Comandos
 O Sungbot provê de comandos úteis que facilitam o cotidiano dos usuários do Discord, além de entretê-los e informá-los. Para facilitar a catalogação, as funcionalidades foram dividas em 5 categorias:
