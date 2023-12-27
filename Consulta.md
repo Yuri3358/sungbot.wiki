@@ -98,3 +98,11 @@ Forma de utilização: `/icon [id do usuário | menção]`
 Assim como o anterior, o comando `/ping` funciona a partir da biblioteca discord.py. Este comando mede, em milissegundos, o tempo que o usuário leva para receber uma resposta do bot.
 
 Forma de utilização: `/ping`
+
+### [Color](https://github.com/Yuri3358/sungbot/blob/master/commands/color.py)
+
+O `/color` é um comando útil para saber qual a cor de um código hex (referência universal para qualquer cor vísivel). Para utilizar, basta inserir o hex (com ou sem a hastag (#) e ver a cor retornada. Saber a cor de um hex é útil em várias aplicações como design de sites, colorização de cargos e embeds.
+
+Diferente dos citados anteriormente, este comando não trabalha com solicitações de API utilizando o requests ou as funções embutidas do Discord.py. A obtenção da imagem gerada é por meio de uma URL pronta que necessita apenas passar o hex e as dimensões da imagem. Desse modo, o Discord se responsabiliza pela apresentação da imagem.
+
+Forma de utilização: `/color {hex_code}`
