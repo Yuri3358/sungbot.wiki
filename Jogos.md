@@ -1,6 +1,6 @@
 # Comandos de Jogos
 ## Apresentação
-Os comandos de jogos tem a finalidade de entreter o usuário, eles envolvem jogos simples contra o bot ou multipropósito. As funcionalidades envolvem lançamento de dado e o clássico jokenpo. 
+Os comandos de jogos tem a finalidade de entreter o usuário, eles envolvem jogos simples contra o bot ou multipropósito. As funcionalidades envolvem a sorte do utilizador.
 
 ## Lista de Comandos
 
@@ -16,5 +16,12 @@ Este comando representa o jogo pedra, papel ou tesoura. O usuário disputará um
 
 O `/jokenpo` funciona a partir do núcleo [Choice](https://github.com/Yuri3358/sungbot/blob/master/commands/choices.py), que aplica conceitos de programação orientada a objetos ao encapsular uma funcionalidade inteira para ser utilizada em outra. O módulo Choice retorna um objeto contendo a escolha do bot, a do usuário e o resultado através do método homônimo `.choice(option)`. 
 
-Forma de utilização: `/jokenpo {escolha}`
+Forma de utilização: `/jokenpo`
+
+### [Choose](https://github.com/Yuri3358/sungbot/blob/master/commands/choose.py)
+O propósito deste comando é entregar ao bot a tomada de decisões por parte do usuário. A quantidade de entradas é indeterminada, portanto, pode ser carregado uma lista de opções desde que essas sejam corretamente separadas por vírgula e um espaço `, `.
+
+O `/choose` funciona recebendo as opções em um único argumento `elements`, que serão os elementos a serem decididos. Posteriomente, os valores são separados a partir de cada vírgula, retornando uma lista (`[]`) com todas as opções enviadas pelo usuário. Por fim, a biblioteca `random` escolhe um elemento aleatório da lista mediante a função `choice()`, retornando a decisão como interação.
+
+Forma de utilização: `/chooose {...elements}`
 
