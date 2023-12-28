@@ -16,12 +16,12 @@ As seções de comandos possuem alguns símbolos para reduzir o excesso de texto
 
 - Colchetes [ ]: os colchetes são utilizados para denotar parâmetros opcionais em comandos, isto é, argumento cuja a falta não compromete o funcionamento do comando;
 
-- Chaves { }: as chaves representam argumentos obrigatórios, ou seja, caso não sejam passados o comando não funcionará.
+- Chaves { }: as chaves representam argumentos obrigatórios, ou seja, caso não sejam passados, o comando não funcionará.
 
 ## Dependências
 Para executar alguns comandos, o Sungbot requisita algumas variáveis de ambiente, que estão organizadas em dois arquivos: `.firebase_credentials.env` e o `.env`, ambos localizados na raíz do projeto (mesmo local que o `main.py`)
 
-- `.firebase_credentials.env`: arquivo que contém todos os lados considerados privados do certificado de autorização JSON do firebase, tal certificação pode ser obtida no [site](https://firebase.google.com) na seção de configurações do projeto. No arquivo, as variáveis devem ser nomeadas com os nomes das chaves da imagem.
+- `.firebase_credentials.env`: arquivo que contém todos os dados considerados privados do certificado de autorização JSON do firebase, tal certificação pode ser obtida no [site](https://firebase.google.com) na seção de configurações do projeto. No arquivo, as variáveis devem ser nomeadas com os nomes das chaves da imagem.
 
 <img src="https://i.imgur.com/nhdMifz.png" width="480px" height="250px">
 
