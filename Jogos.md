@@ -7,7 +7,7 @@ Os comandos de jogos tem a finalidade de entreter o usuário, eles envolvem jogo
 ### [Rolldice](https://github.com/Yuri3358/sungbot/blob/master/commands/rolldice.py)
 O comando `/roll` rola um dado, seu uso pode ser escalado para apostas dentro da comunidade, por exemplo. O número de faces é personalizável, mas a quantia padrão é 6, ou seja, se o usuário não passar nenhum parâmetro, um dado de 6 faces será lançado.
 
-O comando funciona a partir da biblioteca random do Python, ao usuário lançar um dado, a função `randrange()` escolherá um número de 1 a N através do array gerado. O dado não é totalmente aleatório, tendo em vista que os resultados podem repetir com certa facilidade, fenômeno conhecido como pseudoaleatoriedade.
+O comando funciona a partir da biblioteca random do Python, ao usuário lançar um dado, a função `randrange()` escolherá um número de 1 a N através do array gerado. O dado não é totalmente aleatório, tendo em vista que os resultados são influenciados por fatores não correlacionados (e.g horário do computador).
 
 Forma de utilização: `/roll [faces=6]`
 
