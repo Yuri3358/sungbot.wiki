@@ -19,14 +19,22 @@ As seções de comandos possuem alguns símbolos para reduzir o excesso de texto
 - Chaves { }: as chaves representam argumentos obrigatórios, ou seja, caso não sejam passados, o comando não funcionará.
 
 ## Dependências
-Para executar alguns comandos, o Sungbot requisita algumas variáveis de ambiente, que estão organizadas em dois arquivos: `.firebase_credentials.env` e o `.env`, ambos localizados na raíz do projeto (mesmo local que o `main.py`)
+Para executar alguns comandos, o Sungbot requisita algumas variáveis de ambiente, que estão organizadas no arquivo .env. Tal arquivo deve ser adicionado à pasta raíz do projeto, no mesmo local do `main.py`. A seguir está o template a ser colocado no arquivo.
 
-- `.firebase_credentials.env`: arquivo que contém todos os dados considerados privados do certificado de autorização JSON do firebase, tal certificação pode ser obtida no [site](https://firebase.google.com) na seção de configurações do projeto. No arquivo, as variáveis devem ser nomeadas com os nomes das chaves da imagem.
+```env
+PRIVATE_KEY_ID=""
+PRIVATE_KEY=""
+CLIENT_EMAIL=""
+CLIENT_ID=""
+AUTH_URI=""
+TOKEN_URI=""
+AUTH_PROVIDER=""
+CLIENT_x509=""
 
-<img src="https://i.imgur.com/nhdMifz.png" width="480px" height="250px">
-
-- `.env`: aqui se localiza o token do bot e os das APIs mencionadas na seção de [Consulta](https://github.com/Yuri3358/sungbot/wiki/Consulta). Além disso, o arquivo também comporta o código de acionamento do [M.A.D](https://github.com/Yuri3358/sungbot/wiki/Servidor#modo-de-autodestruição). As variáveis devem ser nomeadas conforme a imagem abaixo.
-
-![pilot_naming](https://i.imgur.com/ctOJZEg.png)
+TOKEN=""
+SERPAPI_TOKEN=""
+TOMORROW_TOKEN=""
+MAD_CODE=""
+```
 
 ###
