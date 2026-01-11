@@ -24,6 +24,6 @@ Forma de utilização: `/plot {função} [highlight_x] [highlight_y]`
 
 ### [Calculate](https://github.com/Yuri3358/sungbot/blob/master/commands/calc.py)
 
-O comando `/calc` é utilizado para fazer operações aritméticas simples como somar, dividir, multiplicar e elevar a $x$ (sendo $x \in \mathbb{R}$). Essa funcionalidade é a mais simples da categoria, requisitando ao usuário somente a expressão a ser calculada.
+O comando `/calc` é utilizado para fazer operações aritméticas simples como somar, dividir, multiplicar e elevar a $x$ (sendo $x \in \mathbb{N}$). Essa funcionalidade é a mais simples da categoria, requisitando ao usuário somente a expressão a ser calculada.
 
 Forma de utilização: `/calc {expressão}`
